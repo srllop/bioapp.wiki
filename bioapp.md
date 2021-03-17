@@ -1,0 +1,1 @@
+This is the application done in the Bioinformatics course to calculate some transformations and information about sequences of dna.
